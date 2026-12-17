@@ -1,0 +1,16 @@
+{
+  "name": "Scryfall Synergy Explorer",
+  "short_name": "Synergy Explorer",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#11151d",
+  "theme_color": "#151923",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
